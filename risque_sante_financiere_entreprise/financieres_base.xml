@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <row>
+    <periode_comptable>2021 Q3</periode_comptable>
+    <total_ventes>108164.1</total_ventes>
+    <total_charges>349111.23</total_charges>
+    <salaires>59320.4</salaires>
+    <charges_sociales>9436.59</charges_sociales>
+    <impots_taxes>12164.01</impots_taxes>
+    <amortissements>26216.08</amortissements>
+    <investissements>247567.74</investissements>
+    <emprunts>268190.23</emprunts>
+    <remboursements>91328.49</remboursements>
+    <ecart_ventes_charges>-33090.139999999985</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2021 Q2</periode_comptable>
+    <total_ventes>141718.21</total_ventes>
+    <total_charges>227659.14</total_charges>
+    <salaires>42298.69</salaires>
+    <charges_sociales>10302.56</charges_sociales>
+    <impots_taxes>12569.12</impots_taxes>
+    <amortissements>56428.42</amortissements>
+    <investissements>174739.95</investissements>
+    <emprunts>162488.77</emprunts>
+    <remboursements>27708.57</remboursements>
+    <ecart_ventes_charges>-22393.25</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2023 Q2</periode_comptable>
+    <total_ventes>322805.64</total_ventes>
+    <total_charges>214428.38</total_charges>
+    <salaires>103668.92</salaires>
+    <charges_sociales>34119.49</charges_sociales>
+    <impots_taxes>23520.03</impots_taxes>
+    <amortissements>25471.64</amortissements>
+    <investissements>108480.33</investissements>
+    <emprunts>53119.94</emprunts>
+    <remboursements>16218.95</remboursements>
+    <ecart_ventes_charges>189898.62000000002</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2022 Q4</periode_comptable>
+    <total_ventes>260493.54</total_ventes>
+    <total_charges>371562.83</total_charges>
+    <salaires>50843.26</salaires>
+    <charges_sociales>11159.33</charges_sociales>
+    <impots_taxes>28273.65</impots_taxes>
+    <amortissements>72938.04</amortissements>
+    <investissements>238073.33</investissements>
+    <emprunts>281286.59</emprunts>
+    <remboursements>96754.97</remboursements>
+    <ecart_ventes_charges>29398.660000000003</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2023 Q3</periode_comptable>
+    <total_ventes>463150.87</total_ventes>
+    <total_charges>539967.38</total_charges>
+    <salaires>48149.0</salaires>
+    <charges_sociales>40821.63</charges_sociales>
+    <impots_taxes>20440.23</impots_taxes>
+    <amortissements>55368.2</amortissements>
+    <investissements>50385.75</investissements>
+    <emprunts>430556.52</emprunts>
+    <remboursements>19992.48</remboursements>
+    <ecart_ventes_charges>386168.87</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2023 Q4</periode_comptable>
+    <total_ventes>267301.24</total_ventes>
+    <total_charges>313015.85</total_charges>
+    <salaires>27049.43</salaires>
+    <charges_sociales>49842.53</charges_sociales>
+    <impots_taxes>28978.95</impots_taxes>
+    <amortissements>31531.52</amortissements>
+    <investissements>32050.23</investissements>
+    <emprunts>207144.94</emprunts>
+    <remboursements>97402.28</remboursements>
+    <ecart_ventes_charges>185395.01</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2023 Q1</periode_comptable>
+    <total_ventes>115538.45</total_ventes>
+    <total_charges>720551.16</total_charges>
+    <salaires>47836.16</salaires>
+    <charges_sociales>38545.37</charges_sociales>
+    <impots_taxes>20545.22</impots_taxes>
+    <amortissements>44358.76</amortissements>
+    <investissements>203281.69</investissements>
+    <emprunts>613624.41</emprunts>
+    <remboursements>95856.61</remboursements>
+    <ecart_ventes_charges>-81169.00000000001</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2022 Q3</periode_comptable>
+    <total_ventes>290726.8</total_ventes>
+    <total_charges>413500.61</total_charges>
+    <salaires>193405.18</salaires>
+    <charges_sociales>13141.3</charges_sociales>
+    <impots_taxes>3790.23</impots_taxes>
+    <amortissements>35731.49</amortissements>
+    <investissements>166204.85</investissements>
+    <emprunts>203163.9</emprunts>
+    <remboursements>66746.37</remboursements>
+    <ecart_ventes_charges>88635.60999999999</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2022 Q2</periode_comptable>
+    <total_ventes>324292.76</total_ventes>
+    <total_charges>673017.36</total_charges>
+    <salaires>51069.26</salaires>
+    <charges_sociales>38497.1</charges_sociales>
+    <impots_taxes>15569.53</impots_taxes>
+    <amortissements>11272.64</amortissements>
+    <investissements>65083.57</investissements>
+    <emprunts>567881.47</emprunts>
+    <remboursements>45685.96</remboursements>
+    <ecart_ventes_charges>132634.85</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2021 Q1</periode_comptable>
+    <total_ventes>45492.0</total_ventes>
+    <total_charges>786918.47</total_charges>
+    <salaires>100814.0</salaires>
+    <charges_sociales>32249.14</charges_sociales>
+    <impots_taxes>24903.03</impots_taxes>
+    <amortissements>97137.56</amortissements>
+    <investissements>71633.44</investissements>
+    <emprunts>628952.29</emprunts>
+    <remboursements>96624.27</remboursements>
+    <ecart_ventes_charges>38487.14</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2022 Q1</periode_comptable>
+    <total_ventes>78140.85</total_ventes>
+    <total_charges>701051.93</total_charges>
+    <salaires>115514.39</salaires>
+    <charges_sociales>12539.43</charges_sociales>
+    <impots_taxes>10749.54</impots_taxes>
+    <amortissements>18619.79</amortissements>
+    <investissements>43291.71</investissements>
+    <emprunts>562248.57</emprunts>
+    <remboursements>84632.15</remboursements>
+    <ecart_ventes_charges>-206692.04</ecart_ventes_charges>
+  </row>
+  <row>
+    <periode_comptable>2021 Q4</periode_comptable>
+    <total_ventes>31247.97</total_ventes>
+    <total_charges>700100.86</total_charges>
+    <salaires>57760.04</salaires>
+    <charges_sociales>5962.35</charges_sociales>
+    <impots_taxes>23197.36</impots_taxes>
+    <amortissements>85314.27</amortissements>
+    <investissements>121100.07</investissements>
+    <emprunts>613181.11</emprunts>
+    <remboursements>19047.63</remboursements>
+    <ecart_ventes_charges>-189863.78</ecart_ventes_charges>
+  </row>
+</root>
